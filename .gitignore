@@ -1,0 +1,6 @@
+# Ignore node_modules since it will be recreated
+#when yoy write npm install
+node_modules
+
+#ignorerar mc-filer
+.DS_STore
